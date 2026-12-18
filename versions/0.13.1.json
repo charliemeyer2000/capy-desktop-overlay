@@ -1,0 +1,9 @@
+{
+  "version": "0.13.1",
+  "platforms": {
+    "aarch64-darwin": {
+      "url": "https://downloads.capy.ai/stable/Capy-0.13.1-arm64.dmg",
+      "hash": "sha512-eEX1QkMZ6WnKhD4c4Xf6+pPGsrxwY3J792IWDb9PXlaDYhj0Q19e9wEmmPA27u2zNrLS9FqKnMk4F3ZeLUIvcQ=="
+    }
+  }
+}
